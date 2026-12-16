@@ -174,7 +174,7 @@
             <div class="col-md-4">
                 <div class="card field-card shadow-sm h-100">
                     <img
-                        src="{{ asset('storage/' . $lapangan->gambar) }}"
+                        src="{{ route('lapangan.gambar', basename($lapangan->gambar)) }}"
                         class="field-image"
                         alt="{{ $lapangan->nama_lapangan }}"
                     >

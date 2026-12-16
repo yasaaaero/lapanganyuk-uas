@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
@@ -195,7 +196,7 @@
 
                 <div class="col-lg-6">
                     <img
-                        src="{{ asset('storage/' . $lapangan->gambar) }}"
+                        src="{{ route('lapangan.gambar', basename($lapangan->gambar)) }}"
                         alt="{{ $lapangan->nama_lapangan }}"
                         class="detail-image"
                     >

@@ -23,6 +23,17 @@ Route::get('/contact', function () {
     return view('public.contact');
 })->name('contact');
 
+Route::get('/gambar-lapangan/{filename}', function ($filename) {
+    $filename = basename($filename);
+    $path = storage_path('app/public/lapangan/' . $filename);
+
+    if (!is_file($path)) {
+        abort(404);
+    }
+
+    return response()->file($path);
+})->name('lapangan.gambar');
+
 Route::get('/admin/login', [AuthController::class, 'showLogin'])
     ->name('admin.login');
 
